@@ -1,0 +1,17 @@
+# macOS / OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / local dev tools (if added later)
+node_modules/
+dist/
+*.log
+.env
+.env.*
