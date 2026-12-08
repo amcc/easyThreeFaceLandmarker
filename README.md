@@ -1,5 +1,7 @@
 # 🚀 MediaPipe easyThreeFaceLandmarker
 
+[view a demo](https://lab.amcc.io/easyThreeFaceLandmarker/)
+
 `easyThreeFaceLandmarker` lets you easily use [MediaPipe FaceLandmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) inside a simple beginner [Three.js](https://threejs.org/) project without worrying about async setup, coordinate conversions, or crashing when no face is in view. You can just have fun - then learn the deeper stuff later.
 
 It automatically converts MediaPipe's landmarks into Three.js 3D world coordinates (`(0, 0, 0)` at the centre of the screen, `+y` up, `+z` toward the camera) and can be used in 2 ways:
